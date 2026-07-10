@@ -1,0 +1,20 @@
+{
+  "staff": [
+    {
+      "id": 1,
+      "name": "Nadia Fernando"
+    },
+    {
+      "id": 2,
+      "name": "Ruwan Perera"
+    }
+  ],
+  "attendance": {},
+  "transactions": [],
+  "invoices": [],
+  "settings": {
+    "companyName": "Color Graphic",
+    "currency": "$",
+    "accent": "#00AEEF"
+  }
+}
